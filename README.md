@@ -1,8 +1,8 @@
 # 📦 Mystery Box
 
-**Envelope Pusher:** a smart mailbox that pushes the envelope… to your phone.
+**Letter Know:** the smart mailbox that lets you know when the mail's in.
 
-Envelope Pusher sits in your mailbox and tells you when the mail arrives, so you stop walking out to an empty box.
+Letter Know sits in your mailbox and tells you when the mail arrives, so you stop walking out to an empty box.
 
 * **Mail in the box:** the time-of-flight sensor measures the distance to the floor of the box. A letter or parcel makes that distance shorter.
 * **Door opened:** the accelerometer feels the door move. If the door opens and the distance drops, that's a delivery. If the door opens and the box is empty again, you collected the mail.
