@@ -1,3 +1,14 @@
 # 📦 Mystery Box
 
-What will we build? [Tune in December 16th](https://dev.blues.io/webinars/ai-best-practices-put-to-the-test-building-an-iot-product-in-one-hour/) to find out.
+Description???
+
+## Notehub
+
+* Notehub AppUID: `app:a3e1c773-da1b-4cf9-8d13-32a0575b1e44`
+* Notehub ProductUID: `com.blues.mysterybox`
+* <https://notehub.io/project/app:a3e1c773-da1b-4cf9-8d13-32a0575b1e44>
+
+## Hardware
+
+* Notecard Cell+WiFi
+* Notecarrier CX?
