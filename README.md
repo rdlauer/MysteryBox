@@ -26,3 +26,9 @@ Letter Know sits in your mailbox and tells you when the mail arrives, so you sto
 * [Monochrome 1.3" 128x64 OLED display](https://www.adafruit.com/product/938) (STEMMA QT)
 * [Adafruit STEMMA QT 5-port hub](https://www.adafruit.com/product/5625)
 * [Adafruit LTC4311 I2C extender / active terminator](https://www.adafruit.com/product/4756) (STEMMA QT)
+
+## AI tools
+
+* [Impeccable](https://impeccable.style): agent skill for designing the marketing site. It's in `.claude/skills/impeccable`.
+* [Blues Expert MCP](https://dev.blues.io/tools-and-sdks/generative-ai-tools/blues-expert-mcp/): firmware guidance, Notecard API request validation, and Blues docs search. Server URL: `https://mcp.blues.io/expert/mcp`
+* [Notehub MCP](https://dev.blues.io/tools-and-sdks/generative-ai-tools/notehub-mcp/): access to our Notehub project, devices, and events. Needs a Notehub sign-in. Server URL: `https://mcp.notehub.io/mcp`

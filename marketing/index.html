@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letter Know: the smart mailbox that lets you know</title>
+<meta name="description" content="Letter Know sits in your mailbox and tells you when the mail arrives, so you stop walking out to an empty box.">
+<meta property="og:title" content="Letter Know">
+<meta property="og:description" content="The smart mailbox that lets you know when the mail's in.">
+<meta name="theme-color" content="#ffc83a">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/paytone-one-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<main id="main">
+  <section class="row hero" aria-labelledby="hero-title">
+    <div class="wall">
+      <header class="top">
+        <a class="name" href="#main">Letter Know</a>
+        <nav aria-label="Page">
+          <a href="#knows">How it knows</a>
+          <a href="#inside">Inside the box</a>
+          <a href="#built">How it’s built</a>
+        </nav>
+      </header>
+      <div class="pitch">
+        <h1 id="hero-title">Stop walking out to an empty mailbox.</h1>
+        <p>Letter Know sits in your mailbox and tells you when the mail arrives.</p>
+        <a class="button" href="#built">See how it’s built</a>
+      </div>
+    </div>
+    <div class="casing" role="img" aria-label="An example week of mail, marked in pencil on a door frame. Empty is the lowest mark, then one letter, two letters, a catalog, and a parcel at the top.">
+      <p class="note title">An example week</p>
+      <p class="mark" style="--y:27%;--w:74%;--d:.75s"><span><b class="day">Friday,<br></b>a parcel!</span></p>
+      <p class="mark" style="--y:46%;--w:58%;--d:.6s"><span><b class="day">Thursday,<br></b>a catalog</span></p>
+      <p class="mark" style="--y:62%;--w:46%;--d:.45s"><span><b class="day">Tuesday,<br></b>two letters</span></p>
+      <p class="mark" style="--y:77%;--w:42%;--d:.3s"><span><b class="day">Monday,<br></b>one letter</span></p>
+      <p class="mark" style="--y:91%;--w:30%;--d:.15s"><span>empty</span></p>
+    </div>
+    <div class="outside sky">
+      <div class="mailbox">
+        <img src="assets/img/mascot.webp" width="534" height="494" alt="The Letter Know mailbox, smiling, with its door open and a letter in its hand." fetchpriority="high">
+        <svg class="tuft" viewBox="0 0 114 62" aria-hidden="true"><path d="M4 58C10 48 10 34 6 22c10 8 16 18 18 28C28 36 30 20 26 4c12 12 18 28 20 42C50 32 56 18 66 8c-2 14-2 26 0 38 6-12 14-22 26-28-6 12-8 22-6 32 6-8 14-14 24-16-8 8-12 16-12 24z"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="row demo" id="knows" aria-labelledby="knows-title">
+    <div class="wall">
+      <h2 id="knows-title">It measures the mail.</h2>
+      <p>A small sensor looks down at the floor of the box. When a letter or parcel lands, that distance gets shorter. A second sensor feels the door move.</p>
+      <p>Put the two together and Letter Know can tell a delivery from a pickup.</p>
+    </div>
+    <div class="casing" id="ruler" aria-hidden="true">
+      <p class="mark live" id="livemark"><span>empty</span></p>
+    </div>
+    <div class="outside lawn">
+      <svg class="cutaway" id="cutaway" viewBox="0 0 400 640" role="img" aria-label="Drawing of the inside of the mailbox. A sensor at the top measures the distance down to the mail.">
+        <g stroke="#14244a" stroke-width="6" stroke-linejoin="round">
+          <path d="M172 470h30v164h-30z" fill="#b98a5e"/><path d="M202 470h28v164h-28z" fill="#86593e"/>
+          <path d="M30 470V190a170 170 0 0 1 340 0v280z" fill="#e2483a"/>
+          <path d="M54 452V190a146 146 0 0 1 292 0v262z" fill="#183a6b"/>
+        </g>
+        <path d="M54 452V190a146 146 0 0 1 292 0v262l-40-34H94z" fill="#2667ae" opacity=".55"/>
+        <path transform="translate(128 560) scale(1.28)" d="M4 58C10 48 10 34 6 22c10 8 16 18 18 28C28 36 30 20 26 4c12 12 18 28 20 42C50 32 56 18 66 8c-2 14-2 26 0 38 6-12 14-22 26-28-6 12-8 22-6 32 6-8 14-14 24-16-8 8-12 16-12 24z" fill="#58a64f" stroke="#14244a" stroke-width="4" stroke-linejoin="round"/>
+        <path id="beam" fill="#ffc83a" opacity=".28"/>
+        <g id="pile"></g>
+        <g id="gap" stroke="#ff8a7c" stroke-width="5" stroke-linecap="round" fill="none">
+          <path id="gapline"/><path id="gapend"/>
+        </g>
+        <g stroke="#14244a" stroke-width="5" stroke-linejoin="round">
+          <rect x="160" y="62" width="80" height="30" rx="5" fill="#fff"/>
+          <circle cx="186" cy="77" r="6" fill="#14244a"/><circle cx="214" cy="77" r="6" fill="#14244a"/>
+        </g>
+        <g id="door" stroke="#14244a" stroke-width="6" stroke-linejoin="round">
+          <path d="M30 466h340l-26 82a22 22 0 0 1-20 14H76a22 22 0 0 1-20-14z" fill="#e2483a"/>
+          <path d="M60 480h280l-18 56a12 12 0 0 1-11 8H89a12 12 0 0 1-11-8z" fill="#2f7fc4"/>
+          <rect x="122" y="489" width="156" height="44" rx="6" fill="#0b1220" stroke-width="4"/>
+          <text id="screen" x="200" y="518" text-anchor="middle">Empty</text>
+        </g>
+      </svg>
+    </div>
+    <div class="play" id="controls" hidden>
+      <h3>Put something in the box</h3>
+      <div class="buttons">
+        <button type="button" data-add="letter">Add a letter</button>
+        <button type="button" data-add="catalog">Add a catalog</button>
+        <button type="button" data-add="parcel">Add a parcel</button>
+        <button type="button" class="collect" data-collect aria-disabled="true">Collect the mail</button>
+      </div>
+      <p class="status" id="status" role="status">The box is empty.</p>
+    </div>
+  </section>
+
+  <section class="row inside" id="inside" aria-labelledby="inside-title">
+    <div class="wall">
+      <h2 id="inside-title">It checks on the parcel, too.</h2>
+      <dl>
+        <div><dt>Too hot or too damp</dt><dd>Letter Know measures temperature and humidity in the box, so you know if a parcel is baking in the sun or getting damp.</dd></div>
+        <div><dt>One look at the box</dt><dd>A small screen at the box shows whether mail is waiting.</dd></div>
+        <div><dt>Every event, sent on</dt><dd>Each delivery and each pickup goes to the cloud over cellular or WiFi.</dd></div>
+      </dl>
+    </div>
+    <div class="casing" aria-hidden="true">
+      <div class="note walk">the walk you can skip
+      <svg class="arrow" viewBox="0 0 120 50"><path d="M4 12c34 26 66 30 106 20M92 18l19 14-21 13"/></svg></div>
+    </div>
+    <div class="outside lawn path" aria-hidden="true"></div>
+  </section>
+
+  <section class="row built" id="built" aria-labelledby="built-title">
+    <div class="wall">
+      <h2 id="built-title">How it’s built</h2>
+      <p>Letter Know is a handful of small, off-the-shelf boards. The sensors and the screen join up with plug-in cables through one hub.</p>
+      <h3>Senses</h3>
+      <ul>
+        <li><a href="https://www.adafruit.com/product/3967">VL53L1X distance sensor</a><span>Measures down to the floor of the box. Mail makes the distance shorter.</span></li>
+        <li><a href="https://www.adafruit.com/product/2809">LIS3DH accelerometer</a><span>Feels the door move.</span></li>
+        <li><a href="https://www.adafruit.com/product/4885">SHT40 temperature and humidity sensor</a><span>Notices heat and damp around a parcel.</span></li>
+      </ul>
+      <h3>Shows</h3>
+      <ul>
+        <li><a href="https://www.adafruit.com/product/938">1.3-inch OLED display</a><span>Tells you at the box whether mail is waiting.</span></li>
+      </ul>
+      <h3>Sends</h3>
+      <ul>
+        <li><a href="https://shop.blues.com/products/notecard-cell-wifi">Blues Notecard Cell+WiFi</a><span>Sends each event to <a href="https://blues.com/notehub/">Notehub</a>, the cloud service behind it.</span></li>
+      </ul>
+      <h3>Connects</h3>
+      <ul>
+        <li><a href="https://www.adafruit.com/product/5625">STEMMA QT five-port hub</a><span>One place for the sensors and screen to plug in.</span></li>
+        <li><a href="https://www.adafruit.com/product/4756">LTC4311 I2C extender</a><span>Keeps the signal clean along the cables.</span></li>
+      </ul>
+    </div>
+    <div class="casing" aria-hidden="true"></div>
+    <div class="outside lawn path" aria-hidden="true"></div>
+  </section>
+</main>
+
+<footer class="floor">
+  <div class="mat">
+    <p class="matname">Letter Know</p>
+    <p>The mailbox that lets you know!</p>
+  </div>
+</footer>
+<script src="js/demo.js" defer></script>
+</body>
+</html>

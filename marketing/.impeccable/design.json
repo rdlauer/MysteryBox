@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T16:39:03+00:00",
+  "title": "Design System: Letter Know",
+  "extensions": {
+    "colorMeta": {
+      "hallway-yellow": {
+        "role": "primary",
+        "displayName": "Hallway Yellow",
+        "canonical": "#ffc83a",
+        "tonalRamp": [
+          "#3a2a00",
+          "#664b00",
+          "#946e00",
+          "#c29208",
+          "#ffc83a",
+          "#ffd769",
+          "#ffe69b",
+          "#fff4d1"
+        ]
+      },
+      "logo-blue": {
+        "role": "primary",
+        "displayName": "Logo Blue",
+        "canonical": "#1f5fa8",
+        "tonalRamp": [
+          "#0b2442",
+          "#133d6e",
+          "#184d8b",
+          "#1f5fa8",
+          "#4c86c6",
+          "#7fabdb",
+          "#b4cfec",
+          "#e3eef9"
+        ]
+      },
+      "pencil-red": {
+        "role": "secondary",
+        "displayName": "Pencil Red",
+        "canonical": "#c9301f",
+        "tonalRamp": [
+          "#3d0d07",
+          "#6b180e",
+          "#9b2416",
+          "#c9301f",
+          "#de5b4c",
+          "#ea8b80",
+          "#f4bbb4",
+          "#fce8e5"
+        ]
+      },
+      "navy-ink": {
+        "role": "neutral",
+        "displayName": "Navy Ink",
+        "canonical": "#14244a",
+        "tonalRamp": [
+          "#0b1429",
+          "#14244a",
+          "#2a3d6b",
+          "#47598a",
+          "#6f80ab",
+          "#9aa7c8",
+          "#c6cee1",
+          "#eceff6"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The page headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "pencil-note": {
+        "displayName": "Pencil note",
+        "purpose": "Handwriting on the casing only."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Marks drawing in, demonstration movement, button response."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stacked",
+        "value": "860px"
+      },
+      {
+        "name": "phone",
+        "value": "560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Main button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The page's one main action.",
+      "html": "<a class=\"ds-main\" href=\"#\">See how it’s built</a>",
+      "css": ".ds-main{font:600 18px/1.2 Cabin,sans-serif;border-radius:10px;cursor:pointer;display:inline-block;background:#1f5fa8;color:#fff;padding:17px 32px;text-decoration:none}.ds-main:hover{background:#184d8b;transform:translateY(-2px)}.ds-main:active{transform:scale(.97)}.ds-main:focus-visible{outline:3px solid #14244a;outline-offset:4px}"
+    },
+    {
+      "name": "Demonstration button",
+      "kind": "button",
+      "refersTo": "button-demo",
+      "description": "Adds mail to the box.",
+      "html": "<button class=\"ds-demo\">Add a letter</button>",
+      "css": ".ds-demo{font:600 18px/1.2 Cabin,sans-serif;border-radius:10px;cursor:pointer;background:#fff;color:#14244a;border:3px solid #14244a;padding:13px 18px}.ds-demo:hover{background:#14244a;color:#fff}.ds-demo:active{transform:scale(.97)}.ds-demo:focus-visible{outline:3px solid #14244a;outline-offset:4px}"
+    },
+    {
+      "name": "Collect button",
+      "kind": "button",
+      "refersTo": "button-demo-collect",
+      "description": "Empties the box.",
+      "html": "<button class=\"ds-collect\">Collect the mail</button>",
+      "css": ".ds-collect{font:600 18px/1.2 Cabin,sans-serif;border-radius:10px;cursor:pointer;background:#14244a;color:#fff;border:3px solid #14244a;padding:13px 18px}.ds-collect:hover{background:#1f5fa8;border-color:#1f5fa8}.ds-collect:active{transform:scale(.97)}.ds-collect:focus-visible{outline:3px solid #14244a;outline-offset:4px}"
+    },
+    {
+      "name": "Navigation link",
+      "kind": "nav",
+      "description": "Jumps to a section.",
+      "html": "<a class=\"ds-nav\" href=\"#\">How it knows</a>",
+      "css": ".ds-nav{font:600 17px/1.5 Cabin,sans-serif;color:#14244a;text-decoration:underline 2px transparent;text-underline-offset:.2em}.ds-nav:hover{text-decoration-color:#c9301f}.ds-nav:focus-visible{outline:3px solid #14244a;outline-offset:4px}"
+    },
+    {
+      "name": "Pencil mark",
+      "kind": "custom",
+      "description": "A height mark on the casing.",
+      "html": "<p class=\"ds-mark\">a parcel!</p>",
+      "css": ".ds-mark{margin:0;font:400 30px/1 'Gochi Hand',cursive;color:#14244a}.ds-mark::before{content:'';display:block;width:110px;height:5px;margin-bottom:6px;border-radius:4px;background:#c9301f;transform:rotate(-.6deg)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Height marks on the door frame",
+    "overview": "The page is a front door seen from the hallway. The wall holds the words, the white casing runs the full height of the page, and the doorway looks out at the mailbox. Families pencil their kids' heights on that casing; here it records the mail, because Letter Know works by measuring how much closer the mail has come.\n\nThe drawing style follows the logo: flat color, navy outlines, rounded joins.",
+    "keyCharacteristics": [
+      "One door from lintel to floor, at one scale.",
+      "Whole regions of saturated color.",
+      "Handwriting only where someone could have written on the frame."
+    ],
+    "rules": [
+      {
+        "name": "The Wall Rule",
+        "body": "Color fills a whole region of the door. It is never a small accent on a neutral page.",
+        "section": "colors"
+      },
+      {
+        "name": "The Pencil Rule",
+        "body": "Handwriting appears on the casing and nowhere else.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do keep the casing continuous from the top of the page to the floor.",
+      "Do line up a mark with the thing it measures.",
+      "Do label example data as an example."
+    ],
+    "donts": [
+      "Don't put handwriting on the wall, buttons, or body copy.",
+      "Don't break the wall into rows of equal cards.",
+      "Don't place the mascot on Logo Blue; it disappears."
+    ]
+  }
+}
